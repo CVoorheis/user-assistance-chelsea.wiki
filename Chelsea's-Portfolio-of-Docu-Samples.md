@@ -8,3 +8,5 @@ Here is my documentation which is super neat-o!
 
 
 ![This is my life right now...](https://github.com/CVoorheis/user-assistance-chelsea/blob/main/this-is-fine.0.jpg)
+
+[chelseavoorheis@gmail.com](mailto:chelseavoorheis@gmail.com)
