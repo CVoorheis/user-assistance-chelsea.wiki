@@ -1,3 +1,7 @@
+# Table of Content
+1. [My Topic Title](#My-Topic-Title)
+2. [My Topic Subtitle](#My-Topic-Subtitle)
+
 # Title of my document
 ## Subtitle
 Here is my documentation which is super neat-o!
